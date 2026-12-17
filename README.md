@@ -1,7 +1,5 @@
-ML Engineer at Arm | Global PyTorch Ambassador
+🧠 **Machine Learning Engineer at Arm · Global PyTorch Ambassador**
 
-Working at the intersection of machine learning, compilers, computer architecture and high-performance computing.
-
-PyTorch & ExecuTorch contributor — ML systems, inference optimisation and hardware-aware performance engineering.
-
-Author of CPUPerf.com · Ex-Dyson Robotics · UT Austin
+- ML systems, compilers, computer architecture and high-performance computing.
+- Contributor to **PyTorch** and **ExecuTorch**. Author of [CPUPerf.com](https://cpuperf.com).
+- Previously at Dyson Robotics, Space Park and UT Austin
