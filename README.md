@@ -4,4 +4,4 @@ Working at the intersection of machine learning, compilers, computer architectur
 
 PyTorch & ExecuTorch contributor — ML systems, inference optimisation and hardware-aware performance engineering.
 
-Author of CPUPerf.com · Ex-Dyson Robotics · Former UT Austin MSAI student.
+Author of CPUPerf.com · Ex-Dyson Robotics · UT Austin
